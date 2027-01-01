@@ -5,6 +5,8 @@ chapo: "Femme de ménage, crèche, dons à une association, enfant au collège :
 cible: Tous contribuables
 ---
 
+*Article mis à jour le 1er janvier 2027, suite au changement de règles de la loi de finances pour 2027 : la réduction d'impôt pour frais de scolarité est supprimée pour les revenus 2026.*
+
 On pense souvent que la déclaration de revenus « sait tout ». Pour les salaires et les pensions, c'est en grande partie vrai : ils sont pré-remplis. Pour les dépenses qui donnent droit à un crédit ou à une réduction d'impôt, c'est beaucoup moins sûr. Si une dépense n'est pas déclarée, l'avantage est tout simplement perdu.
 
 Voici les quatre avantages que nous voyons le plus souvent oubliés.
@@ -29,7 +31,7 @@ Un point méconnu : quand les dons dépassent la limite de 20 % du revenu, l'exc
 
 ### 4. Les frais de scolarité des enfants
 
-Un enfant au collège, au lycée ou dans l'enseignement supérieur, rattaché à votre foyer, ouvre droit à une **réduction d'impôt forfaitaire**, dont le montant dépend du niveau d'études. Elle n'est pas toujours pré-remplie, notamment lors d'un changement d'établissement ou d'un premier rattachement.
+Un enfant au collège, au lycée ou dans l'enseignement supérieur, rattaché à votre foyer, ouvrait droit à une **réduction d'impôt forfaitaire**, dont le montant dépendait du niveau d'études. **Elle est supprimée pour les revenus 2026, à déclarer en 2027**. Elle reste à vérifier sur vos déclarations des revenus 2024 et 2025. Elle n'était pas toujours pré-remplie, notamment lors d'un changement d'établissement ou d'un premier rattachement.
 
 ## Pourquoi ces avantages sont-ils oubliés ?
 
@@ -45,7 +47,7 @@ Pas forcément, et c'est une confusion fréquente.
 
 Les crédits d'impôt pour l'**emploi à domicile** et la **garde d'enfant** sont **remboursables** : si leur montant dépasse l'impôt dû, ou si le foyer n'est pas imposable, la différence est versée par l'administration. Un foyer non imposable qui n'a pas déclaré ces dépenses passe donc à côté d'un remboursement.
 
-Les dons et les frais de scolarité ouvrent droit à une **réduction d'impôt**, qui ne peut pas dépasser l'impôt dû.
+Les dons (et, jusqu'aux revenus 2025, les frais de scolarité) ouvrent droit à une **réduction d'impôt**, qui ne peut pas dépasser l'impôt dû.
 
 Plus de 70 % des personnes que nous accompagnons avaient oublié au moins un avantage fiscal. Ces quatre dépenses figurent parmi les points que nous vérifions le plus souvent.
 
