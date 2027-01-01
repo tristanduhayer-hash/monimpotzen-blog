@@ -1,6 +1,6 @@
 ---
 title: "PER : ce qui change en 2026, et ce qu'il faut vérifier sur vos déclarations"
-description: "Report des plafonds sur 5 ans, fin de la déduction à partir de 70 ans : les règles du PER ont évolué en 2026. Ce qui change, ce qui ne change pas, et les oublis les plus fréquents sur les déclarations."
+description: "Fin de la déduction à partir de 70 ans, plafonds non utilisés : les règles du PER ont évolué en 2026. Ce qui change, ce qui ne change pas, et les oublis les plus fréquents sur les déclarations."
 chapo: "Les règles du plan d'épargne retraite ont changé en 2026. Une bonne occasion de vérifier que vos versements ont bien été pris en compte, cette année comme les années passées."
 cible: Détenteurs de PER
 ---
@@ -11,15 +11,13 @@ Voici ce qui change, ce qui ne change pas, et les points que nous vérifions le 
 
 ## Qu'est-ce qui a changé en 2026 ?
 
-Deux évolutions de la loi de finances pour 2026 (loi n° 2026-103 du 19 février 2026) concernent directement les détenteurs de PER.
+La loi de finances pour 2026 (loi n° 2026-103 du 19 février 2026) a modifié la règle applicable à partir de 70 ans. Voici ce point, et un rappel utile sur les plafonds.
 
-### 1. Les plafonds non utilisés se reportent désormais sur 5 ans
+### 1. Les plafonds non utilisés peuvent servir plus tard
 
 Chaque année, votre avis d'imposition indique un **plafond de déduction** pour l'épargne retraite. La part que vous n'utilisez pas n'est pas perdue tout de suite : elle peut servir les années suivantes.
 
-Jusqu'ici, ce report durait **3 ans**. Il passe à **5 ans**, à compter de l'imposition des revenus 2026.
-
-Attention à un détail important : l'allongement vaut pour les plafonds non utilisés **à partir de 2026**. Les plafonds non utilisés des années **2023, 2024 et 2025** gardent leur durée de 3 ans. Concrètement, le plafond non utilisé de 2023 ne pourra plus servir après les versements de 2026.
+Pour vos versements de 2026, la limite comprend le plafond de l'année, plus les restes non utilisés de **2023, 2024 et 2025**. Le plafond non utilisé de 2023 ne peut plus servir pour des versements faits après 2026.
 
 Autre règle souvent méconnue : un versement s'impute **d'abord sur le plafond de l'année**, puis seulement sur les plafonds non utilisés des années précédentes, en commençant par le plus ancien. Un petit versement ne « consomme » donc pas forcément les anciens plafonds.
 
@@ -78,7 +76,7 @@ Les informations que vous saisissez sont reçues par Mon Impôt Zen et servent u
 ## Questions fréquentes
 
 ### Mon plafond non utilisé de 2023 est-il perdu ?
-Pas encore : il peut en général servir pour les versements effectués en 2026. Après, il ne pourra plus être utilisé : l'allongement à 5 ans ne vaut que pour les plafonds non utilisés à partir de 2026.
+Il peut en général servir pour les versements effectués jusqu'à fin 2026. Il ne peut plus être utilisé pour les versements suivants.
 
 ### J'ai plus de 70 ans : puis-je encore verser sur mon PER ?
 La loi de finances pour 2026 prévoit que les versements volontaires faits à partir de 70 ans ne sont plus déductibles du revenu imposable. Pour savoir ce que cela change dans votre situation, rapprochez-vous d'un professionnel habilité.
