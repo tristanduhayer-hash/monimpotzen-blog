@@ -29,7 +29,7 @@ robots: noindex
       <p><strong>Votre imposition est élevée ?</strong> Des solutions légales existent. Si vous le souhaitez, nous pouvons vous mettre en relation avec un professionnel spécialisé : dites-le-nous lors de votre étude offerte. Les dirigeants de Mon Impôt Zen dirigent également des sociétés de gestion de patrimoine.</p>
     </div>
     <p style="margin-top:22px"><a class="bouton" id="res-cta" href="{{ site.calendly }}" rel="noopener">Réserver mon étude offerte (30 min)</a></p>
-    <p class="avertissement">Ce pré-diagnostic repose uniquement sur vos réponses : il ne constitue ni une analyse de vos déclarations, ni un conseil personnalisé. Seule l'étude de vos avis d'imposition permet de savoir si une rectification est possible. En général, vos revenus 2023 peuvent encore être rectifiés jusqu'au 31 décembre 2026, ainsi que ceux de 2024 et 2025 (la date exacte dépend de votre avis d'imposition).</p>
+    <p class="avertissement">Ce pré-diagnostic repose uniquement sur vos réponses : il ne constitue ni une analyse de vos déclarations, ni un conseil personnalisé. Seule l'étude de vos avis d'imposition permet de savoir si une rectification est possible. En 2027, vos revenus 2024 et 2025 peuvent en général encore être corrigés (la date exacte dépend de votre avis d'imposition).</p>
     <button type="button" id="diag-recommencer" class="diag-retour">↺ Recommencer</button>
   </section>
 </div>
@@ -41,7 +41,7 @@ robots: noindex
     { id: 'nue', q: 'Louez-vous un ou plusieurs logements vides (non meublés) ?', r: [['Oui', 'oui'], ['Non', 'non']] },
     { id: 'credit', si: function (a) { return a.nue === 'oui'; }, q: 'Avez-vous un crédit en cours sur ce logement ?', r: [['Oui', 'oui'], ['Non', 'non']] },
     { id: 'regime', si: function (a) { return a.nue === 'oui'; }, q: 'Comment déclarez-vous vos loyers ?', aide: 'Le « micro-foncier » applique un abattement forfaitaire ; le « réel » permet de déduire vos charges.', r: [['Au micro-foncier', 'micro'], ['Au régime réel', 'reel'], ['Je ne sais pas', 'nsp']] },
-    { id: 'travaux', si: function (a) { return a.nue === 'oui'; }, q: 'Avez-vous fait des travaux dans ce logement depuis 2023 ?', r: [['Oui', 'oui'], ['Non', 'non']] },
+    { id: 'travaux', si: function (a) { return a.nue === 'oui'; }, q: 'Avez-vous fait des travaux dans ce logement depuis 2024 ?', r: [['Oui', 'oui'], ['Non', 'non']] },
     { id: 'meuble', q: 'Louez-vous un logement meublé (LMNP, location saisonnière) ?', r: [['Oui', 'oui'], ['Non', 'non']] },
     { id: 'pinel', q: 'Avez-vous investi en Pinel, Duflot, Denormandie ou Scellier ?', r: [['Oui', 'oui'], ['Non', 'non']] },
     { id: 'frontalier', q: 'Travaillez-vous en Suisse ou en Allemagne ?', r: [['En Suisse', 'suisse'], ['En Allemagne', 'allemagne'], ['Non', 'non']] },
@@ -107,7 +107,7 @@ robots: noindex
     $('res-texte').textContent = n === 0
       ? 'D’après vos réponses, votre situation semble simple. Une étude de vos avis d’imposition permet de s’en assurer, gratuitement.'
       : (forts >= 3
-        ? 'Votre situation fait partie de celles où les oublis sont les plus fréquents. Faites vérifier vos déclarations avant le 31 décembre.'
+        ? 'Votre situation fait partie de celles où les oublis sont les plus fréquents. Faites vérifier vos déclarations.'
         : 'Ces points sont souvent source d’oublis dans la déclaration de revenus. Une étude de vos avis d’imposition permet de le vérifier.');
     $('res-patrimoine').hidden = rep.impot !== 'oui';
     var url = '{{ site.calendly }}?utm_source=blog&utm_medium=prediagnostic&utm_campaign=points_' + n;

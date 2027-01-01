@@ -24,7 +24,7 @@ permalink: /etude-offerte/
 Nous ne vous demandons jamais vos identifiants impots.gouv.fr.
 
 ## Pourquoi maintenant ?
-Une déclaration peut en général être rectifiée jusqu'au 31 décembre de la 2e année qui suit la mise en recouvrement de l'impôt. Pour vos **revenus 2023**, l'échéance tombe donc en général le **31 décembre 2026** (la date exacte dépend de votre avis d'imposition).
+En 2027, les déclarations des **revenus 2024 et 2025** peuvent en général encore être corrigées (la date exacte dépend de votre avis d'imposition). Et la déclaration de vos revenus 2026 se prépare dès maintenant, pour le printemps 2027 : c'est le bon moment pour faire le point.
 
 <a class="bouton" href="{{ site.calendly }}" rel="noopener">Réserver mon étude offerte</a>
 

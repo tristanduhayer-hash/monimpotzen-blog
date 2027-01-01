@@ -6,7 +6,7 @@ sitemap: false
 <div class="article etroit" markdown="1">
 # Politique de confidentialité
 
-*Dernière mise à jour : 11 octobre 2026*
+*Dernière mise à jour : 1er janvier 2027*
 
 ## 1. Qui sommes-nous ?
 Le responsable du traitement de vos données est **Mon Impôt Zen**, SAS, SIRET 991 351 313 00010, 72, Vieux Chemin de Bergheim, 67600 Sélestat.
@@ -32,7 +32,7 @@ Nous ne vous demandons jamais vos identifiants impots.gouv.fr : lors des rendez-
 ## 4. Qui reçoit vos données ?
 - Les dirigeants de Mon Impôt Zen, Emir Catic et Tristan Duhayer.
 - Nos prestataires techniques, qui agissent sur nos instructions : prise de rendez-vous (Calendly), réseaux sociaux et messagerie (Meta, LinkedIn), outils de visioconférence, de messagerie et de suivi des demandes, hébergement de ce site (GitHub) et police de caractères (Fontshare).
-- **Avec votre accord uniquement** : des sociétés de gestion de patrimoine partenaires. Les dirigeants de Mon Impôt Zen dirigent également des sociétés de gestion de patrimoine, et Mon Impôt Zen peut être rémunéré par ces sociétés pour la mise en relation.
+- **Avec votre accord uniquement** : des sociétés de gestion de patrimoine partenaires. Les fondateurs de Mon Impôt Zen exercent aussi des responsabilités dans des sociétés de gestion de patrimoine. Mon Impôt Zen ne perçoit aucune rémunération pour la mise en relation.
 
 Vos données ne sont **jamais vendues**.
 
